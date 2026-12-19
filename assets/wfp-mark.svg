@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-label="Lime WFP Spark logo with violet shadow and underline"><defs>
+<linearGradient id="bolt" x2=".93" y2="1"><stop stop-color="#f4ff99"/><stop offset=".72" stop-color="#c9fa60"/><stop offset="1" stop-color="#a7e845"/></linearGradient>
+<linearGradient id="orb" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1b142b"/><stop offset="1" stop-color="#39276f"/></linearGradient>
+<clipPath id="social"><circle cx="1105" cy="705" r="74"/></clipPath></defs><g transform="translate(0 0) scale(1)"><rect x="0" y="0" width="360" height="360" rx="0" fill="url(#orb)"/><g transform="translate(0 0) scale(1)">
+    <g transform="translate(28 -2) rotate(-7 180 180) skewX(-9)">
+    <g transform="translate(7 11)" fill="#342271" stroke="#342271" stroke-width="8" stroke-linejoin="round"><path d="M42 128H67L77 182L92 151H106L122 182L133 128H158L139 225H118L99 188L80 225H61Z"/><path d="M171 128H238L225 151H194V170H225V191H194V225H171Z"/><path fill-rule="evenodd" d="M245 128H286C311 128 327 142 327 165C327 188 311 202 286 202H268V225H245ZM268 150V180H285C297 180 303 174 303 165C303 155 297 150 285 150Z"/></g>
+    <g fill="url(#bolt)"><path d="M42 128H67L77 182L92 151H106L122 182L133 128H158L139 225H118L99 188L80 225H61Z"/><path d="M171 128H238L225 151H194V170H225V191H194V225H171Z"/><path fill-rule="evenodd" d="M245 128H286C311 128 327 142 327 165C327 188 311 202 286 202H268V225H245ZM268 150V180H285C297 180 303 174 303 165C303 155 297 150 285 150Z"/></g></g>
+    <path d="M77 264L258 245L249 260L67 278Z" fill="#8956ff"/>
+    
+    </g></g></svg>
